@@ -28,7 +28,8 @@ No frameworks. No build tools. No dependencies.
 | 02 | Experience | Timeline of 5 roles across India and the US |
 | 03 | Projects | Lightspeed x Shopify Sync Engine (flagship) + ModusMove, QuantMind Lab, SymptomSolvr AI, Product Listing Quality Engine |
 | 04 | Skills | 5 categories, proficiency bars, and Beyond the Code panel |
-| 05 | Connect | Contact form and social links |
+| 05 | Fit Check | Ask about a skill or paste a job description; answers come only from resume facts, in the browser |
+| 06 | Connect | Contact links and resume download |
 
 ## Run Locally
 

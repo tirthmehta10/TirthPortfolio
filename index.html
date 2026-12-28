@@ -36,7 +36,8 @@
         <li><a class="js-scroll-trigger" href="#experience"><span class="nav-num">02</span>Experience</a></li>
         <li><a class="js-scroll-trigger" href="#projects"><span class="nav-num">03</span>Projects</a></li>
         <li><a class="js-scroll-trigger" href="#skills"><span class="nav-num">04</span>Skills</a></li>
-        <li><a class="js-scroll-trigger" href="#connect"><span class="nav-num">05</span>Connect</a></li>
+        <li><a class="js-scroll-trigger" href="#fit"><span class="nav-num">05</span>Fit Check</a></li>
+        <li><a class="js-scroll-trigger" href="#connect"><span class="nav-num">06</span>Connect</a></li>
       </ul>
       <div class="nav-status">
         <span class="status-pulse"></span>
@@ -88,6 +89,10 @@
             <i class="fas fa-file-download"></i>
             <span>Resume</span>
           </a>
+          <button type="button" class="btn-outline btn-quick" data-quick-open aria-haspopup="dialog">
+            <i class="fas fa-bolt"></i>
+            <span>30-sec Summary</span>
+          </button>
         </div>
 
         <div class="hero-socials reveal-up" style="--delay:420ms">
@@ -365,10 +370,14 @@
             <div class="mega-company dm-mono">Dillon Automotive &middot; DDRV.com &middot; Boise, Idaho</div>
             <p class="mega-desc">A production Node.js + Redis service that syncs 120K+ SKUs hourly from Lightspeed, WPS and Parts Unlimited into Shopify with 95% fewer API calls. It automates dropship fulfillment across 12 warehouses, onboards supplier catalogs from CSV, XML and REST feeds, and grounds AI product descriptions in 3,000+ approved examples. Online orders and net sales tripled year over year.</p>
             <div class="mega-metrics">
-              <div class="metric-box"><span class="metric-n">120K+</span><span class="metric-l">SKUs synced hourly</span></div>
-              <div class="metric-box"><span class="metric-n">1,206</span><span class="metric-l">online orders, up from 356</span></div>
-              <div class="metric-box"><span class="metric-n">$193K</span><span class="metric-l">net sales, up from $62K</span></div>
-              <div class="metric-box"><span class="metric-n">95%</span><span class="metric-l">fewer Shopify API calls</span></div>
+              <button type="button" class="metric-box active" aria-pressed="true" data-story="A Node.js + Redis service syncs 120K+ SKUs every hour from Lightspeed, WPS and Parts Unlimited into Shopify."><span class="metric-n">120K+</span><span class="metric-l">SKUs synced hourly</span></button>
+              <button type="button" class="metric-box" aria-pressed="false" data-story="Online orders tripled year over year, from 356 to 1,206, on the back of the sync service that keeps 120K+ SKUs current."><span class="metric-n">1,206</span><span class="metric-l">online orders, up from 356</span></button>
+              <button type="button" class="metric-box" aria-pressed="false" data-story="Net sales tripled year over year, from $62K to $193K, alongside the growth in online orders."><span class="metric-n">$193K</span><span class="metric-l">net sales, up from $62K</span></button>
+              <button type="button" class="metric-box" aria-pressed="false" data-story="The Redis layer means the service makes 95% fewer Shopify API calls while still syncing every hour."><span class="metric-n">95%</span><span class="metric-l">fewer Shopify API calls</span></button>
+            </div>
+            <div class="metric-story" id="metricStory" aria-live="polite">
+              <span class="ms-tag">HOW</span>
+              <span class="ms-text">A Node.js + Redis service syncs 120K+ SKUs every hour from Lightspeed, WPS and Parts Unlimited into Shopify.</span>
             </div>
             <div class="subsystem-tabs">
               <button class="sys-tab active" data-tab="catalog">Catalog</button>
@@ -468,6 +477,48 @@
               </div>
             </div>
           </div>
+        </div>
+      </div>
+
+      <div class="proj-grid-label dm-mono">// More Production Systems &middot; Dillon Automotive</div>
+      <div class="sys-grid">
+        <div class="sys-card reveal-up">
+          <div class="sys-card-head">
+            <h4 class="sys-card-title">KPI Pace Dashboard</h4>
+            <span class="sys-card-badge dm-mono"><span class="ft-status-dot"></span> IN PRODUCTION</span>
+          </div>
+          <p class="sys-card-desc">Automated KPI reporting for 8 businesses: a nightly SFTP-to-Azure SQL pipeline feeding a FastAPI / Azure Functions REST API with role-based access.</p>
+          <div class="sys-flow" aria-label="Data flow">
+            <span class="flow-node fn-data">Nightly SFTP</span><span class="flow-arrow">&rarr;</span>
+            <span class="flow-node fn-data">Azure SQL</span><span class="flow-arrow">&rarr;</span>
+            <span class="flow-node">FastAPI / Azure Functions</span><span class="flow-arrow">&rarr;</span>
+            <span class="flow-node">Role-based dashboard</span>
+          </div>
+          <div class="sys-stats">
+            <div class="metric-box"><span class="metric-n">8</span><span class="metric-l">businesses</span></div>
+            <div class="metric-box"><span class="metric-n">52K+</span><span class="metric-l">operations</span></div>
+            <div class="metric-box"><span class="metric-n">0.13%</span><span class="metric-l">failure rate</span></div>
+          </div>
+          <div class="proj-card-tags"><span class="tag tag-sm">Python</span><span class="tag tag-sm">FastAPI</span><span class="tag tag-sm">Azure Functions</span><span class="tag tag-sm">Azure SQL</span><span class="tag tag-sm">SFTP</span></div>
+        </div>
+        <div class="sys-card reveal-up">
+          <div class="sys-card-head">
+            <h4 class="sys-card-title">CRM Sales Reporting ETL</h4>
+            <span class="sys-card-badge dm-mono"><span class="ft-status-dot"></span> IN PRODUCTION</span>
+          </div>
+          <p class="sys-card-desc">Daily sales visibility for leadership across 7 stores: a Python ETL workflow ingests ~40 VinSolutions CRM exports and reconciles them against source totals before publishing.</p>
+          <div class="sys-flow" aria-label="Data flow">
+            <span class="flow-node fn-data">VinSolutions exports</span><span class="flow-arrow">&rarr;</span>
+            <span class="flow-node">Python ETL</span><span class="flow-arrow">&rarr;</span>
+            <span class="flow-node">Reconcile vs source totals</span><span class="flow-arrow">&rarr;</span>
+            <span class="flow-node fn-data">Funnel metrics + rankings</span>
+          </div>
+          <div class="sys-stats">
+            <div class="metric-box"><span class="metric-n">7</span><span class="metric-l">stores</span></div>
+            <div class="metric-box"><span class="metric-n">~40</span><span class="metric-l">CRM exports</span></div>
+            <div class="metric-box"><span class="metric-n">Daily</span><span class="metric-l">leadership view</span></div>
+          </div>
+          <div class="proj-card-tags"><span class="tag tag-sm">Python</span><span class="tag tag-sm">ETL</span><span class="tag tag-sm">VinSolutions CRM</span><span class="tag tag-sm">Data Reconciliation</span></div>
         </div>
       </div>
 
@@ -576,11 +627,54 @@
     </div>
   </section>
 
-  <!-- CONNECT -->
-  <section id="connect" class="content-section alt-section connect-section">
+  <!-- FIT CHECK -->
+  <section id="fit" class="content-section alt-section">
     <div class="section-inner">
       <div class="section-header">
         <span class="section-num dm-mono">05 /</span>
+        <h2 class="section-title">Fit Check</h2>
+      </div>
+      <p class="fit-intro reveal-up">Hiring for a role? Ask a quick question or paste the job description, and see exactly where my experience lines up &mdash; with the evidence behind each match.</p>
+      <div class="fit-layout">
+        <div class="fit-card reveal-up">
+          <div class="fit-card-title dm-mono">// ASK</div>
+          <h3>Has he worked with&hellip;?</h3>
+          <div class="fit-chips">
+            <button type="button" class="fit-chip" data-q="LLMs and RAG">LLMs &amp; RAG</button>
+            <button type="button" class="fit-chip" data-q="REST APIs">REST APIs</button>
+            <button type="button" class="fit-chip" data-q="Java and Spring Boot">Java / Spring Boot</button>
+            <button type="button" class="fit-chip" data-q="Python data pipelines and ETL">Data pipelines</button>
+            <button type="button" class="fit-chip" data-q="Azure and AWS cloud">Cloud</button>
+            <button type="button" class="fit-chip" data-q="Docker and CI/CD">Docker / CI-CD</button>
+            <button type="button" class="fit-chip" data-q="leadership and ownership">Leadership</button>
+            <button type="button" class="fit-chip" data-q="education and degree">Education</button>
+          </div>
+          <form class="fit-ask-row" id="fitAskForm">
+            <input class="fit-input" id="fitAskInput" type="text" autocomplete="off" placeholder="e.g. Redis, React, microservices&hellip;" aria-label="Ask about a skill or topic" />
+            <button type="submit" class="btn-primary fit-btn"><span>Ask</span></button>
+          </form>
+          <div class="fit-out" id="fitAskOut" aria-live="polite"></div>
+        </div>
+        <div class="fit-card reveal-up" style="--delay:100ms">
+          <div class="fit-card-title dm-mono">// MATCH A ROLE</div>
+          <h3>Paste a job description</h3>
+          <textarea class="fit-textarea" id="fitJd" placeholder="Paste the requirements section here&hellip;" aria-label="Job description"></textarea>
+          <div class="fit-btn-row">
+            <button type="button" class="btn-primary fit-btn" id="fitJdBtn"><i class="fas fa-search"></i><span>Check fit</span></button>
+            <button type="button" class="btn-outline fit-btn" id="fitJdClear"><span>Clear</span></button>
+          </div>
+          <div class="fit-out" id="fitJdOut" aria-live="polite"></div>
+        </div>
+      </div>
+      <p class="fit-note dm-mono">// Runs entirely in your browser. Every answer is taken from my resume &mdash; nothing is generated, and nothing you paste is sent anywhere.</p>
+    </div>
+  </section>
+
+  <!-- CONNECT -->
+  <section id="connect" class="content-section connect-section">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="section-num dm-mono">06 /</span>
         <h2 class="section-title">Let's Connect</h2>
       </div>
       <div class="connect-layout">
@@ -596,6 +690,7 @@
             <span>Download Resume (PDF)</span>
           </a>
           <p class="connect-recruiter dm-mono">// For recruiters &amp; hiring managers</p>
+          <button type="button" class="copy-email" id="copyEmail"><i class="far fa-copy"></i><span>Copy email address</span></button>
         </div>
         <div class="connect-right reveal-right" style="--delay:150ms">
           <div class="connect-links-title dm-mono">// Find me on</div>
@@ -616,6 +711,37 @@
       <span class="footer-copy dm-mono">&copy; <span id="footer-year">2026</span></span>
     </div>
   </footer>
+
+  <!-- QUICK VIEW -->
+  <div class="qv-backdrop" id="quickView" role="dialog" aria-modal="true" aria-labelledby="qvName" aria-hidden="true">
+    <div class="qv-panel">
+      <button type="button" class="qv-close" data-quick-close aria-label="Close summary">&times;</button>
+      <div class="qv-eyebrow dm-mono">// 30-SECOND SUMMARY</div>
+      <div class="qv-name" id="qvName">Tirth Mehta</div>
+      <div class="qv-role dm-mono">Software Developer &middot; Boise, ID</div>
+      <p class="qv-lede">3+ years in Java, Python and JavaScript. Sole developer of three production systems spanning data pipelines, third-party integrations and AI-enabled applications.</p>
+      <div class="qv-stats">
+        <div class="qv-stat"><b>120K+</b><span>SKUs synced hourly</span></div>
+        <div class="qv-stat"><b>3x</b><span>online orders &amp; net sales, YoY</span></div>
+        <div class="qv-stat"><b>0.13%</b><span>failure rate over 52K+ operations</span></div>
+        <div class="qv-stat"><b>3,000+</b><span>examples grounding the RAG system</span></div>
+      </div>
+      <dl class="qv-rows">
+        <div class="qv-row"><dt>NOW</dt><dd><strong>Dillon Automotive</strong> &middot; Software Developer &middot; Dec 2024 &ndash; Present</dd></div>
+        <div class="qv-row"><dt>BEFORE</dt><dd><strong>Marlabs</strong> (Hilton&rsquo;s hotel reservation platform) &middot; <strong>UT Dallas</strong> &middot; <strong>Softvan</strong></dd></div>
+        <div class="qv-row"><dt>EDUCATION</dt><dd><strong>M.S. Computer Science</strong>, UT Dallas &middot; GPA 3.6 / 4</dd></div>
+      </dl>
+      <div class="qv-pills">
+        <span class="pill">Java</span><span class="pill">Python</span><span class="pill">JavaScript</span><span class="pill">Node.js</span><span class="pill">FastAPI</span><span class="pill">Spring Boot</span><span class="pill">Azure SQL</span><span class="pill">Redis</span><span class="pill pill-accent">LLMs</span><span class="pill pill-accent">RAG</span>
+      </div>
+      <div class="qv-actions">
+        <a href="Tirth_Mehta_Resume.pdf" class="btn-primary" download><i class="fas fa-file-download"></i><span>Download Resume</span></a>
+        <a href="mailto:tirthmehta1099@gmail.com" class="btn-outline"><i class="fas fa-envelope"></i><span>Email</span></a>
+        <a href="https://www.linkedin.com/in/tirthmehta10/" target="_blank" class="btn-outline"><i class="fab fa-linkedin-in"></i><span>LinkedIn</span></a>
+        <a href="#fit" class="btn-outline js-scroll-trigger" data-quick-close><i class="fas fa-search"></i><span>Check fit for your role</span></a>
+      </div>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>
