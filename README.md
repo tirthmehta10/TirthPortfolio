@@ -25,8 +25,8 @@ No frameworks. No build tools. No dependencies.
 | # | Section | Description |
 |---|---------|-------------|
 | 01 | About | Hero with particle canvas, typing effect, and 3D floating cards |
-| 02 | Experience | Timeline of 6 roles across India and the US |
-| 03 | Projects | DDRV Shopify Sync Engine (flagship) + 3 other projects |
+| 02 | Experience | Timeline of 5 roles across India and the US |
+| 03 | Projects | Lightspeed x Shopify Sync Engine (flagship) + ModusMove, QuantMind Lab, SymptomSolvr AI, Product Listing Quality Engine |
 | 04 | Skills | 5 categories, proficiency bars, and Beyond the Code panel |
 | 05 | Connect | Contact form and social links |
 

@@ -267,19 +267,19 @@ document.querySelectorAll('.js-scroll-trigger').forEach(link => {
   const sequences = [
     {
       cmd: 'node sync_engine.js --redis',
-      output: '✓ Fetched 85,247 SKUs from Lightspeed\n✓ Redis cache warm (12ms)\n✓ Enqueued 1,204 delta updates\n✓ Claude SEO enrichment: done'
+      output: '✓ 120K+ SKUs synced hourly\n✓ Lightspeed · WPS · Parts Unlimited\n✓ Redis cache: 95% fewer Shopify API calls\n✓ RAG descriptions: grounded'
     },
     {
       cmd: 'git log --oneline -4',
-      output: 'a3f9c2e feat: LeMans CDN image pipeline\n7b1d04a fix: GraphQL pagination edge\n2c8e71a perf: Redis TTL optimization\n94fa30c feat: Claude batch enrichment'
+      output: 'a3f9c2e feat: RAG retrieval with Voyage AI\n7b1d04a fix: GraphQL pagination edge\n2c8e71a perf: Redis TTL optimization\n94fa30c feat: split-order dropship routing'
     },
     {
       cmd: 'npm run fulfill:wps',
-      output: '▶ Orders pulled: 14\n▶ Submitted to WPS API: 14\n▶ Tracking pushed to Shopify: 14\n✓ Zero manual touchpoints'
+      output: '▶ Orders pulled: 14\n▶ Submitted to WPS API: 14\n▶ Tracking pushed to Shopify: 14\n✓ No manual order routing'
     },
     {
       cmd: 'cat stack.txt',
-      output: 'Node.js · Shopify GraphQL · Redis\nAnthropic Claude API · Java · Python\nLightspeed · WPS · Parts Unlimited · BRP\nBuilt @ DDRV.COM · Boise, Idaho'
+      output: 'Java · Python · JavaScript · SQL\nNode.js · FastAPI · Spring Boot · Redis\nClaude · OpenAI · Voyage AI · RAG\nBuilt @ Dillon Automotive · Boise, ID'
     }
   ];
 
@@ -325,10 +325,10 @@ document.querySelectorAll('.js-scroll-trigger').forEach(link => {
 
   const phrases = [
     'Software Developer',
-    'Shopify Automation Engineer',
+    'Backend & Integrations Developer',
     'AI Integration Specialist',
     'Full Stack Developer',
-    'Node.js Architect',
+    'LLM / RAG Builder',
     'Data Pipeline Engineer',
   ];
 

@@ -647,6 +647,7 @@ strong { font-weight: 700; color: var(--text); }
 
 /* ── Projects ────────────────────────────────────────────────── */
 .proj-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.proj-grid.proj-grid-4 { grid-template-columns: repeat(2, 1fr); }
 .proj-card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 1.5rem; display: flex; flex-direction: column; gap: 0.75rem; transition: border-color 0.2s, transform 0.2s; }
 .proj-card:hover { border-color: rgba(138,100,255,0.35); transform: translateY(-4px); }
 .proj-card-top { display: flex; justify-content: space-between; align-items: center; }
@@ -736,6 +737,7 @@ strong { font-weight: 700; color: var(--text); }
   .nav-status { display: none; }
   .hero-name { font-size: clamp(2.8rem, 12vw, 4rem); }
   .proj-grid { grid-template-columns: 1fr; }
+  .proj-grid.proj-grid-4 { grid-template-columns: 1fr; }
   .exp-rail { display: none; }
   .stats-row { grid-template-columns: 1fr 1fr 1fr; }
   body { cursor: auto; }
